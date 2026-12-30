@@ -4,6 +4,7 @@ const nextConfig = {
     remotePatterns: [
       { protocol: 'https', hostname: 'i.ibb.co' },
       { protocol: 'https', hostname: 'images.unsplash.com' },
+      { protocol: 'https', hostname: 'covers.openlibrary.org' },
       { protocol: 'https', hostname: 'lh3.googleusercontent.com' },
     ],
   },

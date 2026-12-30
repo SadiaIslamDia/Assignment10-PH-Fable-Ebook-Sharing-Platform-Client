@@ -3,8 +3,8 @@
 Frontend web application for **Fable**, a digital ebook sharing platform connecting readers, collectors, and independent writers worldwide. Built with Next.js App Router, Tailwind CSS, Framer Motion, BetterAuth, Recharts, and `next-themes`.
 
 ## Live URL
-- **Live Site:** `https://your-fable-client.vercel.app` (replace with deployed Vercel URL)
-- **Backend API:** `https://your-fable-server.vercel.app`
+- **Live Site:** https://fable-ebook-sharing-platform-one.vercel.app
+- **Backend API:** https://assignment10-ph-fable-ebook-sharing.vercel.app
 
 ## Purpose
 Fable democratizes access to independent literature by giving emerging writers a studio to publish and sell original ebooks while offering readers a refined, distraction-free discovery and reading experience.
